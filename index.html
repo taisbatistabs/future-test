@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>teste importante</title>
+
+</head>
+
+<body>
+
+    <h1>Carregando futuro pedido de casamento...</h1>
+
+    <p>Escolha com cuidado 😌</p>
+
+
+    <a href="aprovado.html">
+
+        <button>
+            Aceitar com futuro sim
+        </button>
+
+    </a>
+    <br><br>
+
+
+    <button onclick="mudarTexto(this)">
+
+        Aceitar com futuro não
+
+    </button>
+
+
+    <script>
+
+        function mudarTexto(botao) {
+
+            botao.innerHTML = "Vai aceitar sim, clica de novo 😌";
+
+            botao.onclick = function () {
+
+                window.location.href = "aprovado.html";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>
